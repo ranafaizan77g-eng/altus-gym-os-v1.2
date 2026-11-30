@@ -1,0 +1,12 @@
+{
+  "max_bytes": 24000000,
+  "archives": [
+    {
+      "name": "atlas-gym-complete.zip",
+      "bytes": 1378091,
+      "MB": 1.38,
+      "sha256": "e2624985eeeedf0254d9e44f38a84d34f1aa9c7bce2ec2417eaa58a9748f106b",
+      "files": 866
+    }
+  ]
+}
